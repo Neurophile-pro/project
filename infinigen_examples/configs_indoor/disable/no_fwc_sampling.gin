@@ -1,0 +1,3 @@
+room_floors.sample = False
+room_walls.sample = False
+room_ceilings.sample = False
